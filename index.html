@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Automation</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Task Automation </h2>
+    <form id="task-form">
+      <input type="text" id="task-name" placeholder="Task Name" required />
+      <input type="time" id="task-time" required />
+      <select id="task-action">
+        <option value="email">Send Email</option>
+        <option value="notify">Send Notification</option>
+        <option value="report">Generate Report</option>
+      </select>
+      <button type="submit">Add Task</button>
+    </form>
+
+    <div class="task-list" id="task-list">     
+    </div>
+  </div>
+</body>
+</html>
